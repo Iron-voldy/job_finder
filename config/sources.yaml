@@ -1,0 +1,51 @@
+sources:
+  topjobs:
+    enabled: true
+    name: "TopJobs.lk"
+    base_url: "https://www.topjobs.lk"
+    search_url: "https://www.topjobs.lk/applicant/vacancybykeyword.jsp"
+    rate_limit_seconds: 2
+    max_pages: 5
+    timeout: 15
+    retry_attempts: 3
+
+  ikman:
+    enabled: true
+    name: "ikman.lk"
+    base_url: "https://ikman.lk"
+    search_url: "https://ikman.lk/en/ads/sri-lanka/jobs"
+    rate_limit_seconds: 2
+    max_pages: 5
+    timeout: 15
+    retry_attempts: 3
+
+  xpressjobs:
+    enabled: false
+    name: "XpressJobs"
+    base_url: "https://xpress.jobs"
+    search_url: "https://xpress.jobs/search"
+    rate_limit_seconds: 2
+    max_pages: 3
+    timeout: 15
+    retry_attempts: 3
+
+scoring:
+  exact_title_match: 35
+  related_title_match: 20
+  skill_overlap: 20
+  fresh_posting_days: 7
+  fresh_posting_score: 10
+  direct_apply_score: 10
+  complete_metadata_score: 5
+
+deduplication:
+  fuzzy_threshold: 85
+  fields_for_fuzzy: ["title", "company", "location"]
+
+output:
+  directory: "output"
+  date_format: "%Y-%m-%d"
+
+logging:
+  level: "INFO"
+  directory: "logs"

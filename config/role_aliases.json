@@ -1,0 +1,102 @@
+{
+  "AI Engineer": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "ML Engineer",
+    "LLM Engineer",
+    "Generative AI Engineer",
+    "NLP Engineer",
+    "Data Scientist",
+    "Applied AI Engineer",
+    "MLOps Engineer",
+    "AI Research Engineer",
+    "Deep Learning Engineer",
+    "Computer Vision Engineer",
+    "Artificial Intelligence Engineer"
+  ],
+  "Junior AI Engineer": [
+    "Junior AI Engineer",
+    "Associate AI Engineer",
+    "Junior ML Engineer",
+    "Junior Machine Learning Engineer",
+    "AI Intern",
+    "Machine Learning Intern",
+    "Junior Data Scientist",
+    "Associate Data Scientist",
+    "Graduate AI Engineer",
+    "Trainee AI Engineer"
+  ],
+  "Machine Learning Engineer": [
+    "Machine Learning Engineer",
+    "ML Engineer",
+    "AI Engineer",
+    "Data Scientist",
+    "MLOps Engineer",
+    "Research Engineer",
+    "Applied Scientist"
+  ],
+  "Data Scientist": [
+    "Data Scientist",
+    "Machine Learning Scientist",
+    "Data Analyst",
+    "Research Scientist",
+    "ML Engineer",
+    "Business Intelligence Analyst",
+    "Analytics Engineer"
+  ],
+  "Data Engineer": [
+    "Data Engineer",
+    "Data Pipeline Engineer",
+    "ETL Developer",
+    "Big Data Engineer",
+    "Analytics Engineer",
+    "Database Engineer"
+  ],
+  "Software Engineer": [
+    "Software Engineer",
+    "Software Developer",
+    "Application Developer",
+    "Backend Engineer",
+    "Full Stack Developer",
+    "Full Stack Engineer",
+    "Backend Developer"
+  ],
+  "Frontend Developer": [
+    "Frontend Developer",
+    "Front End Developer",
+    "Frontend Engineer",
+    "React Developer",
+    "Vue Developer",
+    "Angular Developer",
+    "UI Developer",
+    "Web Developer"
+  ],
+  "Backend Developer": [
+    "Backend Developer",
+    "Backend Engineer",
+    "Server Side Developer",
+    "API Developer",
+    "Python Developer",
+    "Node.js Developer",
+    "Java Developer"
+  ],
+  "DevOps Engineer": [
+    "DevOps Engineer",
+    "Site Reliability Engineer",
+    "SRE",
+    "Cloud Engineer",
+    "Infrastructure Engineer",
+    "Platform Engineer",
+    "AWS Engineer",
+    "Kubernetes Engineer"
+  ],
+  "QA Engineer": [
+    "QA Engineer",
+    "Quality Assurance Engineer",
+    "Test Engineer",
+    "Software Tester",
+    "SDET",
+    "Automation Engineer",
+    "QA Analyst"
+  ]
+}
