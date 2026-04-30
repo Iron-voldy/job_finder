@@ -36,7 +36,38 @@ An Excel file is created in the `output/` folder:
 output/jobs_2026-04-24.xlsx
 ```
 
+## Send Job Application Email
+
+Use `apply.py` when you have a company email address. It sends the AI Engineer application email with this subject:
+
+```text
+Application for AI Engineer Role – Hasindu Wanninayake
+```
+
+First set your SMTP login. For Gmail, use an app password, not your normal Gmail password:
+
+```powershell
+$env:SMTP_USER="hasindutwm@gmail.com"
+$env:SMTP_PASSWORD="your-gmail-app-password"
+```
+
+Preview without sending:
+
+```bash
+python apply.py careers@example.com --dry-run
+```
+
+Send for real:
+
+```bash
+python apply.py careers@example.com
+```
+
+The script attaches `CV_Hasindu_Wanninayake.pdf` automatically and records sent applications in `data/applications_sent.csv`.
+
 ## Excel Sheets
+
+Only jobs posted within the last 7 days are exported. Older jobs and jobs with no detectable posted date are ignored so the report stays focused on current opportunities.
 
 | Sheet | Description |
 |---|---|
@@ -78,9 +109,24 @@ sources:
     enabled: true
   ikman:
     enabled: true
+  jobseeker:
+    enabled: true
+  whatsapp_exports:
+    enabled: true
   xpressjobs:
     enabled: false   # enable when ready
 ```
+
+### WhatsApp job channel imports
+
+WhatsApp Channels and groups normally do not expose message history to a public scraper. This project supports them through local text imports:
+
+1. Join or follow the channel/group in WhatsApp.
+2. Copy useful job posts, or export a chat where export is available.
+3. Save the text as a `.txt` file in `data/whatsapp/`.
+4. Run `python run.py` as usual.
+
+The Jobs & Interns channel URL is already stored in `config/sources.yaml` under `sources.whatsapp_exports.channel_url`.
 
 ## Project Structure
 
@@ -102,6 +148,8 @@ job_find/
       base.py               # abstract source class
       topjobs.py            # TopJobs.lk scraper
       ikman.py              # ikman.lk scraper
+      jobseeker.py           # Jobseeker.lk scraper
+      whatsapp_exports.py    # Local WhatsApp text import parser
       xpressjobs.py         # XpressJobs scraper (Phase 2)
     exporters/
       excel_exporter.py     # Excel report generator
@@ -127,6 +175,8 @@ job_find/
 |---|---|---|
 | TopJobs.lk | Phase 1 | Major Sri Lankan job board |
 | ikman.lk | Phase 1 | Classifieds with job listings |
+| Jobseeker.lk | Active | Public WordPress vacancy pages, including IT / internship / remote categories |
+| WhatsApp exports | Active | Reads copied/exported `.txt` job posts from `data/whatsapp/` |
 | XpressJobs | Phase 2 | Enable in sources.yaml |
 
 ## Scoring Model
@@ -139,6 +189,20 @@ job_find/
 | Fresh posting (≤7 days) | 10 |
 | Direct apply path | 10 |
 | Complete metadata | 5 |
+| Work from home / remote priority | 40 |
+| Hybrid priority | 30 |
+| Near Malabe/Kaduwela/Battaramulla/Kadawatha priority | 25 |
+| Company review rating priority | up to 15 |
+
+Personal priority settings live under `scoring.priority` in `config/sources.yaml`.
+Company reviews are optional manual ratings from `0` to `5`:
+
+```yaml
+scoring:
+  priority:
+    company_reviews:
+      "Example Pvt Ltd": 4.2
+```
 
 ## Automation (Windows Task Scheduler)
 

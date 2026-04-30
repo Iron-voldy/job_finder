@@ -70,9 +70,13 @@ def infer_job_type(text: str) -> str:
 
 def infer_work_mode(text: str) -> str:
     lower = text.lower()
+    remote_terms = [
+        "work from home", "work-from-home", "wfh", "home based", "home-based",
+        "fully remote", "remote",
+    ]
     if "remote" in lower and "hybrid" in lower:
         return "Hybrid"
-    if "remote" in lower:
+    if any(term in lower for term in remote_terms):
         return "Remote"
     if "hybrid" in lower:
         return "Hybrid"

@@ -19,6 +19,33 @@ sources:
     timeout: 15
     retry_attempts: 3
 
+  jobseeker:
+    enabled: true
+    name: "Jobseeker.lk"
+    base_url: "https://jobseeker.lk"
+    search_url: "https://jobseeker.lk/?s="
+    rate_limit_seconds: 2
+    max_pages: 2
+    max_search_terms: 4
+    timeout: 15
+    retry_attempts: 3
+    category_paths:
+      - "/"
+      - "/category/it-jobs/"
+      - "/category/internship/"
+      - "/category/remote-work-opportunity/"
+      - "/category/engineering/"
+
+  whatsapp_exports:
+    enabled: true
+    name: "WhatsApp exports"
+    channel_url: "https://whatsapp.com/channel/0029Va9Xpxx8PgsOtsAbFn45"
+    export_dir: "data/whatsapp"
+    rate_limit_seconds: 0
+    max_pages: 1
+    timeout: 5
+    retry_attempts: 1
+
   xpressjobs:
     enabled: false
     name: "XpressJobs"
@@ -37,6 +64,20 @@ scoring:
   fresh_posting_score: 10
   direct_apply_score: 10
   complete_metadata_score: 5
+  priority:
+    # Personal priority bonus added on top of relevance score.
+    # Work from home is intentionally highest, then hybrid, then nearby locations.
+    work_from_home_score: 40
+    hybrid_score: 30
+    near_malabe_score: 25
+    near_malabe_radius_km: 10
+    company_review_max_score: 15
+    company_review_good_rating: 3.5
+    company_review_match_threshold: 85
+    # Optional manual review ratings, 0-5. Example:
+    # company_reviews:
+    #   "Example Pvt Ltd": 4.2
+    company_reviews: {}
 
 deduplication:
   fuzzy_threshold: 85

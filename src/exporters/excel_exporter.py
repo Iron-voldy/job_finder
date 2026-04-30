@@ -31,7 +31,8 @@ DISPLAY_COLUMNS = [
     "job_type", "work_mode", "experience_text",
     "description", "skills",
     "apply_method", "apply_email", "apply_url", "phone_or_whatsapp",
-    "source_url", "score", "notes",
+    "source_url", "score", "priority_score", "priority_notes",
+    "company_review_rating", "notes",
 ]
 
 

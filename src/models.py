@@ -29,6 +29,9 @@ class JobRecord(BaseModel):
     source_url: str = ""
     scraped_at: Optional[datetime] = None
     score: float = 0.0
+    priority_score: float = 0.0
+    priority_notes: str = ""
+    company_review_rating: Optional[float] = None
     duplicate_key: str = ""
     notes: str = ""
 

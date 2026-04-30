@@ -1,0 +1,348 @@
+2026-04-29 10:13:46 [INFO] job_find.main: === Job Find Run: 2026-04-29 ===
+2026-04-29 10:13:46 [INFO] job_find.main: Roles requested: ['junior AI Engineer', 'AI Engineer', 'Automation Engineer', 'Data Scientist', 'Software Engineer']
+2026-04-29 10:13:46 [INFO] job_find.main: Total unique search keywords: 58
+2026-04-29 10:13:46 [INFO] job_find.main: Active sources: ['topjobs.lk', 'ikman.lk', 'jobseeker.lk', 'whatsapp_exports']
+2026-04-29 10:13:46 [INFO] job_find.main: --- Scraping: topjobs.lk ---
+2026-04-29 10:13:46 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (11 keywords)
+2026-04-29 10:13:47 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:13:49 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 198 raw rows, contributed to totals
+2026-04-29 10:13:51 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:14:19 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4640 raw rows, contributed to totals
+2026-04-29 10:14:21 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:14:22 [INFO] job_find.topjobs.lk: [topjobs] HNS: 92 raw rows, contributed to totals
+2026-04-29 10:14:24 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 0
+2026-04-29 10:14:24 [INFO] job_find.main: [topjobs.lk] Role 'junior AI Engineer': 0 records collected
+2026-04-29 10:14:24 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (13 keywords)
+2026-04-29 10:14:24 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:14:25 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 198 raw rows, contributed to totals
+2026-04-29 10:14:27 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:15:01 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4640 raw rows, contributed to totals
+2026-04-29 10:15:03 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:15:04 [INFO] job_find.topjobs.lk: [topjobs] HNS: 93 raw rows, contributed to totals
+2026-04-29 10:15:06 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 8
+2026-04-29 10:15:06 [INFO] job_find.main: [topjobs.lk] Role 'AI Engineer': 8 records collected
+2026-04-29 10:15:06 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (53 keywords)
+2026-04-29 10:15:06 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:15:07 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 198 raw rows, contributed to totals
+2026-04-29 10:15:09 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:15:57 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4640 raw rows, contributed to totals
+2026-04-29 10:15:59 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:16:01 [INFO] job_find.topjobs.lk: [topjobs] HNS: 92 raw rows, contributed to totals
+2026-04-29 10:16:03 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 95
+2026-04-29 10:16:03 [INFO] job_find.main: [topjobs.lk] Role 'Automation Engineer': 95 records collected
+2026-04-29 10:16:03 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (7 keywords)
+2026-04-29 10:16:04 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:16:07 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 189 raw rows, contributed to totals
+2026-04-29 10:16:09 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:17:02 [ERROR] job_find.topjobs.lk: [topjobs.lk] GET failed https://www.topjobs.lk/applicant/vacancybyfunctionalarea.jsp?FA=RDS: HTTPSConnectionPool(host='www.topjobs.lk', port=443): Read timed out. (read timeout=15)
+2026-04-29 10:17:02 [INFO] job_find.topjobs.lk: [topjobs] RDS: 0 raw rows, contributed to totals
+2026-04-29 10:17:04 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:17:06 [INFO] job_find.topjobs.lk: [topjobs] HNS: 93 raw rows, contributed to totals
+2026-04-29 10:17:08 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 0
+2026-04-29 10:17:08 [INFO] job_find.main: [topjobs.lk] Role 'Data Scientist': 0 records collected
+2026-04-29 10:17:08 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (7 keywords)
+2026-04-29 10:17:10 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:17:11 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 198 raw rows, contributed to totals
+2026-04-29 10:17:13 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:18:09 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4640 raw rows, contributed to totals
+2026-04-29 10:18:11 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:18:12 [INFO] job_find.topjobs.lk: [topjobs] HNS: 93 raw rows, contributed to totals
+2026-04-29 10:18:14 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 62
+2026-04-29 10:18:14 [INFO] job_find.main: [topjobs.lk] Role 'Software Engineer': 62 records collected
+2026-04-29 10:18:14 [INFO] job_find.main: --- Scraping: ikman.lk ---
+2026-04-29 10:18:14 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:18:31 [INFO] job_find.ikman.lk: [ikman] Searching: 'junior AI Engineer'
+2026-04-29 10:18:40 [INFO] job_find.ikman.lk: [ikman] No results for 'junior AI Engineer' page 1
+2026-04-29 10:18:40 [INFO] job_find.ikman.lk: [ikman] 'junior AI Engineer' => 0 records
+2026-04-29 10:18:40 [INFO] job_find.ikman.lk: [ikman] Searching: 'Junior AI Engineer'
+2026-04-29 10:18:45 [INFO] job_find.ikman.lk: [ikman] No results for 'Junior AI Engineer' page 1
+2026-04-29 10:18:45 [INFO] job_find.ikman.lk: [ikman] 'Junior AI Engineer' => 0 records
+2026-04-29 10:18:45 [INFO] job_find.ikman.lk: [ikman] Searching: 'Associate AI Engineer'
+2026-04-29 10:18:49 [INFO] job_find.ikman.lk: [ikman] No results for 'Associate AI Engineer' page 1
+2026-04-29 10:18:49 [INFO] job_find.ikman.lk: [ikman] 'Associate AI Engineer' => 0 records
+2026-04-29 10:18:49 [INFO] job_find.ikman.lk: [ikman] Searching: 'Junior ML Engineer'
+2026-04-29 10:18:54 [INFO] job_find.ikman.lk: [ikman] No results for 'Junior ML Engineer' page 1
+2026-04-29 10:18:54 [INFO] job_find.ikman.lk: [ikman] 'Junior ML Engineer' => 0 records
+2026-04-29 10:18:54 [INFO] job_find.ikman.lk: [ikman] Searching: 'Junior Machine Learning Engineer'
+2026-04-29 10:18:58 [INFO] job_find.ikman.lk: [ikman] No results for 'Junior Machine Learning Engineer' page 1
+2026-04-29 10:18:58 [INFO] job_find.ikman.lk: [ikman] 'Junior Machine Learning Engineer' => 0 records
+2026-04-29 10:18:58 [INFO] job_find.main: [ikman.lk] Role 'junior AI Engineer': 0 records collected
+2026-04-29 10:18:58 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:19:09 [INFO] job_find.ikman.lk: [ikman] Searching: 'AI Engineer'
+2026-04-29 10:19:14 [INFO] job_find.ikman.lk: [ikman] No results for 'AI Engineer' page 1
+2026-04-29 10:19:14 [INFO] job_find.ikman.lk: [ikman] 'AI Engineer' => 0 records
+2026-04-29 10:19:14 [INFO] job_find.ikman.lk: [ikman] Searching: 'Machine Learning Engineer'
+2026-04-29 10:19:18 [INFO] job_find.ikman.lk: [ikman] No results for 'Machine Learning Engineer' page 1
+2026-04-29 10:19:18 [INFO] job_find.ikman.lk: [ikman] 'Machine Learning Engineer' => 0 records
+2026-04-29 10:19:18 [INFO] job_find.ikman.lk: [ikman] Searching: 'ML Engineer'
+2026-04-29 10:19:23 [INFO] job_find.ikman.lk: [ikman] No results for 'ML Engineer' page 1
+2026-04-29 10:19:23 [INFO] job_find.ikman.lk: [ikman] 'ML Engineer' => 0 records
+2026-04-29 10:19:23 [INFO] job_find.ikman.lk: [ikman] Searching: 'LLM Engineer'
+2026-04-29 10:19:27 [INFO] job_find.ikman.lk: [ikman] No results for 'LLM Engineer' page 1
+2026-04-29 10:19:27 [INFO] job_find.ikman.lk: [ikman] 'LLM Engineer' => 0 records
+2026-04-29 10:19:27 [INFO] job_find.ikman.lk: [ikman] Searching: 'Generative AI Engineer'
+2026-04-29 10:19:32 [INFO] job_find.ikman.lk: [ikman] No results for 'Generative AI Engineer' page 1
+2026-04-29 10:19:32 [INFO] job_find.ikman.lk: [ikman] 'Generative AI Engineer' => 0 records
+2026-04-29 10:19:32 [INFO] job_find.main: [ikman.lk] Role 'AI Engineer': 0 records collected
+2026-04-29 10:19:32 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:19:40 [INFO] job_find.ikman.lk: [ikman] Searching: 'Automation Engineer'
+2026-04-29 10:19:45 [INFO] job_find.ikman.lk: [ikman] No results for 'Automation Engineer' page 1
+2026-04-29 10:19:45 [INFO] job_find.ikman.lk: [ikman] 'Automation Engineer' => 0 records
+2026-04-29 10:19:45 [INFO] job_find.ikman.lk: [ikman] Searching: 'AI Engineer'
+2026-04-29 10:19:49 [INFO] job_find.ikman.lk: [ikman] No results for 'AI Engineer' page 1
+2026-04-29 10:19:49 [INFO] job_find.ikman.lk: [ikman] 'AI Engineer' => 0 records
+2026-04-29 10:19:49 [INFO] job_find.ikman.lk: [ikman] Searching: 'Machine Learning Engineer'
+2026-04-29 10:19:53 [INFO] job_find.ikman.lk: [ikman] No results for 'Machine Learning Engineer' page 1
+2026-04-29 10:19:53 [INFO] job_find.ikman.lk: [ikman] 'Machine Learning Engineer' => 0 records
+2026-04-29 10:19:53 [INFO] job_find.ikman.lk: [ikman] Searching: 'ML Engineer'
+2026-04-29 10:19:57 [INFO] job_find.ikman.lk: [ikman] No results for 'ML Engineer' page 1
+2026-04-29 10:19:57 [INFO] job_find.ikman.lk: [ikman] 'ML Engineer' => 0 records
+2026-04-29 10:19:57 [INFO] job_find.ikman.lk: [ikman] Searching: 'LLM Engineer'
+2026-04-29 10:20:01 [INFO] job_find.ikman.lk: [ikman] No results for 'LLM Engineer' page 1
+2026-04-29 10:20:01 [INFO] job_find.ikman.lk: [ikman] 'LLM Engineer' => 0 records
+2026-04-29 10:20:02 [INFO] job_find.main: [ikman.lk] Role 'Automation Engineer': 0 records collected
+2026-04-29 10:20:02 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:20:10 [INFO] job_find.ikman.lk: [ikman] Searching: 'Data Scientist'
+2026-04-29 10:20:15 [INFO] job_find.ikman.lk: [ikman] No results for 'Data Scientist' page 1
+2026-04-29 10:20:15 [INFO] job_find.ikman.lk: [ikman] 'Data Scientist' => 0 records
+2026-04-29 10:20:15 [INFO] job_find.ikman.lk: [ikman] Searching: 'Machine Learning Scientist'
+2026-04-29 10:20:20 [INFO] job_find.ikman.lk: [ikman] No results for 'Machine Learning Scientist' page 1
+2026-04-29 10:20:20 [INFO] job_find.ikman.lk: [ikman] 'Machine Learning Scientist' => 0 records
+2026-04-29 10:20:20 [INFO] job_find.ikman.lk: [ikman] Searching: 'Data Analyst'
+2026-04-29 10:20:24 [INFO] job_find.ikman.lk: [ikman] No results for 'Data Analyst' page 1
+2026-04-29 10:20:24 [INFO] job_find.ikman.lk: [ikman] 'Data Analyst' => 0 records
+2026-04-29 10:20:24 [INFO] job_find.ikman.lk: [ikman] Searching: 'Research Scientist'
+2026-04-29 10:20:28 [INFO] job_find.ikman.lk: [ikman] No results for 'Research Scientist' page 1
+2026-04-29 10:20:28 [INFO] job_find.ikman.lk: [ikman] 'Research Scientist' => 0 records
+2026-04-29 10:20:28 [INFO] job_find.ikman.lk: [ikman] Searching: 'ML Engineer'
+2026-04-29 10:20:33 [INFO] job_find.ikman.lk: [ikman] No results for 'ML Engineer' page 1
+2026-04-29 10:20:33 [INFO] job_find.ikman.lk: [ikman] 'ML Engineer' => 0 records
+2026-04-29 10:20:33 [INFO] job_find.main: [ikman.lk] Role 'Data Scientist': 0 records collected
+2026-04-29 10:20:33 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:20:41 [INFO] job_find.ikman.lk: [ikman] Searching: 'Software Engineer'
+2026-04-29 10:20:46 [INFO] job_find.ikman.lk: [ikman] No results for 'Software Engineer' page 1
+2026-04-29 10:20:46 [INFO] job_find.ikman.lk: [ikman] 'Software Engineer' => 0 records
+2026-04-29 10:20:46 [INFO] job_find.ikman.lk: [ikman] Searching: 'Software Developer'
+2026-04-29 10:20:51 [INFO] job_find.ikman.lk: [ikman] 'Software Developer' => 2 records
+2026-04-29 10:20:53 [INFO] job_find.ikman.lk: [ikman] Searching: 'Application Developer'
+2026-04-29 10:20:57 [INFO] job_find.ikman.lk: [ikman] No results for 'Application Developer' page 1
+2026-04-29 10:20:57 [INFO] job_find.ikman.lk: [ikman] 'Application Developer' => 0 records
+2026-04-29 10:20:57 [INFO] job_find.ikman.lk: [ikman] Searching: 'Backend Engineer'
+2026-04-29 10:21:02 [INFO] job_find.ikman.lk: [ikman] No results for 'Backend Engineer' page 1
+2026-04-29 10:21:02 [INFO] job_find.ikman.lk: [ikman] 'Backend Engineer' => 0 records
+2026-04-29 10:21:02 [INFO] job_find.ikman.lk: [ikman] Searching: 'Full Stack Developer'
+2026-04-29 10:21:06 [INFO] job_find.ikman.lk: [ikman] No results for 'Full Stack Developer' page 1
+2026-04-29 10:21:06 [INFO] job_find.ikman.lk: [ikman] 'Full Stack Developer' => 0 records
+2026-04-29 10:21:06 [INFO] job_find.main: [ikman.lk] Role 'Software Engineer': 2 records collected
+2026-04-29 10:21:06 [INFO] job_find.main: --- Scraping: jobseeker.lk ---
+2026-04-29 10:21:49 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'junior AI Engineer': 0 records
+2026-04-29 10:21:49 [INFO] job_find.main: [jobseeker.lk] Role 'junior AI Engineer': 0 records collected
+2026-04-29 10:22:33 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'AI Engineer': 39 records
+2026-04-29 10:22:33 [INFO] job_find.main: [jobseeker.lk] Role 'AI Engineer': 39 records collected
+2026-04-29 10:23:19 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'Automation Engineer': 71 records
+2026-04-29 10:23:19 [INFO] job_find.main: [jobseeker.lk] Role 'Automation Engineer': 71 records collected
+2026-04-29 10:24:01 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'Data Scientist': 36 records
+2026-04-29 10:24:01 [INFO] job_find.main: [jobseeker.lk] Role 'Data Scientist': 36 records collected
+2026-04-29 10:24:48 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'Software Engineer': 65 records
+2026-04-29 10:24:48 [INFO] job_find.main: [jobseeker.lk] Role 'Software Engineer': 65 records collected
+2026-04-29 10:24:48 [INFO] job_find.main: --- Scraping: whatsapp_exports ---
+2026-04-29 10:24:48 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'junior AI Engineer': 0 records from data\whatsapp
+2026-04-29 10:24:48 [INFO] job_find.main: [whatsapp_exports] Role 'junior AI Engineer': 0 records collected
+2026-04-29 10:24:48 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'AI Engineer': 0 records from data\whatsapp
+2026-04-29 10:24:48 [INFO] job_find.main: [whatsapp_exports] Role 'AI Engineer': 0 records collected
+2026-04-29 10:24:48 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'Automation Engineer': 0 records from data\whatsapp
+2026-04-29 10:24:48 [INFO] job_find.main: [whatsapp_exports] Role 'Automation Engineer': 0 records collected
+2026-04-29 10:24:48 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'Data Scientist': 0 records from data\whatsapp
+2026-04-29 10:24:48 [INFO] job_find.main: [whatsapp_exports] Role 'Data Scientist': 0 records collected
+2026-04-29 10:24:48 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'Software Engineer': 0 records from data\whatsapp
+2026-04-29 10:24:48 [INFO] job_find.main: [whatsapp_exports] Role 'Software Engineer': 0 records collected
+2026-04-29 10:24:48 [INFO] job_find.main: Total raw records: 378
+2026-04-29 10:24:48 [INFO] job_find.dedupe: Deduplication: 378 => 182 records (removed 196)
+2026-04-29 10:24:48 [INFO] job_find.main: After deduplication: 182 records
+2026-04-29 10:24:48 [INFO] job_find.scoring: Scoring complete. Top score: 85.0
+2026-04-29 10:24:48 [INFO] job_find.main: Top 5 jobs:
+2026-04-29 10:24:48 [INFO] job_find.main:   1. [85.0] Machine Learning Engineer – Intern @  (jobseeker.lk)
+2026-04-29 10:24:48 [INFO] job_find.main:   2. [78.9] Machine Learning Engineer Internship @  (jobseeker.lk)
+2026-04-29 10:24:48 [INFO] job_find.main:   3. [77.6] Machine Learning Engineer internship @  (jobseeker.lk)
+2026-04-29 10:24:48 [INFO] job_find.main:   4. [70.5] Software Engineer -Backend (1) @ Jobfactory (topjobs.lk)
+2026-04-29 10:24:48 [INFO] job_find.main:   5. [69.1] Software Engineer Intern @  (jobseeker.lk)
+2026-04-29 10:24:48 [INFO] job_find.history_store: Loaded 42 previous records from jobs_2026-04-28.json
+2026-04-29 10:24:50 [INFO] job_find.excel_exporter: Excel exported: output\jobs_2026-04-29.xlsx
+2026-04-29 10:24:50 [INFO] job_find.main: Excel output: output\jobs_2026-04-29.xlsx
+2026-04-29 10:24:50 [INFO] job_find.snapshots: Processed data saved: data\processed\20260429_102450_deduped_scored.json (182 records)
+2026-04-29 10:24:50 [INFO] job_find.history_store: History saved: data\history\jobs_2026-04-29.json (182 records)
+2026-04-29 10:29:18 [INFO] job_find.main: === Job Find Run: 2026-04-29 ===
+2026-04-29 10:29:18 [INFO] job_find.main: Roles requested: ['junior AI Engineer', 'AI Engineer', 'Automation Engineer', 'Data Scientist', 'Software Engineer']
+2026-04-29 10:29:18 [INFO] job_find.main: Total unique search keywords: 58
+2026-04-29 10:29:18 [INFO] job_find.main: Active sources: ['topjobs.lk', 'ikman.lk', 'jobseeker.lk', 'whatsapp_exports']
+2026-04-29 10:29:18 [INFO] job_find.main: --- Scraping: topjobs.lk ---
+2026-04-29 10:29:18 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (11 keywords)
+2026-04-29 10:29:19 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:29:20 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 198 raw rows, contributed to totals
+2026-04-29 10:29:22 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:29:45 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4640 raw rows, contributed to totals
+2026-04-29 10:29:47 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:29:47 [INFO] job_find.topjobs.lk: [topjobs] HNS: 92 raw rows, contributed to totals
+2026-04-29 10:29:49 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 0
+2026-04-29 10:29:49 [INFO] job_find.main: [topjobs.lk] Role 'junior AI Engineer': 0 records collected
+2026-04-29 10:29:49 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (13 keywords)
+2026-04-29 10:29:50 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:29:50 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 198 raw rows, contributed to totals
+2026-04-29 10:29:52 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:30:20 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4640 raw rows, contributed to totals
+2026-04-29 10:30:22 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:30:22 [INFO] job_find.topjobs.lk: [topjobs] HNS: 93 raw rows, contributed to totals
+2026-04-29 10:30:24 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 8
+2026-04-29 10:30:24 [INFO] job_find.main: [topjobs.lk] Role 'AI Engineer': 8 records collected
+2026-04-29 10:30:24 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (53 keywords)
+2026-04-29 10:30:24 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:30:25 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 200 raw rows, contributed to totals
+2026-04-29 10:30:27 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:30:51 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4640 raw rows, contributed to totals
+2026-04-29 10:30:53 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:30:53 [INFO] job_find.topjobs.lk: [topjobs] HNS: 93 raw rows, contributed to totals
+2026-04-29 10:30:55 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 95
+2026-04-29 10:30:55 [INFO] job_find.main: [topjobs.lk] Role 'Automation Engineer': 95 records collected
+2026-04-29 10:30:55 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (7 keywords)
+2026-04-29 10:30:56 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:30:56 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 200 raw rows, contributed to totals
+2026-04-29 10:30:58 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:31:22 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4640 raw rows, contributed to totals
+2026-04-29 10:31:24 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:31:24 [INFO] job_find.topjobs.lk: [topjobs] HNS: 93 raw rows, contributed to totals
+2026-04-29 10:31:26 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 0
+2026-04-29 10:31:26 [INFO] job_find.main: [topjobs.lk] Role 'Data Scientist': 0 records collected
+2026-04-29 10:31:26 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (7 keywords)
+2026-04-29 10:31:27 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-29 10:31:27 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 200 raw rows, contributed to totals
+2026-04-29 10:31:29 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-29 10:31:51 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4640 raw rows, contributed to totals
+2026-04-29 10:31:53 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-29 10:31:53 [INFO] job_find.topjobs.lk: [topjobs] HNS: 93 raw rows, contributed to totals
+2026-04-29 10:31:55 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 62
+2026-04-29 10:31:55 [INFO] job_find.main: [topjobs.lk] Role 'Software Engineer': 62 records collected
+2026-04-29 10:31:55 [INFO] job_find.main: --- Scraping: ikman.lk ---
+2026-04-29 10:31:55 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:32:04 [INFO] job_find.ikman.lk: [ikman] Searching: 'junior AI Engineer'
+2026-04-29 10:32:12 [INFO] job_find.ikman.lk: [ikman] No results for 'junior AI Engineer' page 1
+2026-04-29 10:32:12 [INFO] job_find.ikman.lk: [ikman] 'junior AI Engineer' => 0 records
+2026-04-29 10:32:12 [INFO] job_find.ikman.lk: [ikman] Searching: 'Junior AI Engineer'
+2026-04-29 10:32:16 [INFO] job_find.ikman.lk: [ikman] No results for 'Junior AI Engineer' page 1
+2026-04-29 10:32:16 [INFO] job_find.ikman.lk: [ikman] 'Junior AI Engineer' => 0 records
+2026-04-29 10:32:16 [INFO] job_find.ikman.lk: [ikman] Searching: 'Associate AI Engineer'
+2026-04-29 10:32:21 [INFO] job_find.ikman.lk: [ikman] No results for 'Associate AI Engineer' page 1
+2026-04-29 10:32:21 [INFO] job_find.ikman.lk: [ikman] 'Associate AI Engineer' => 0 records
+2026-04-29 10:32:21 [INFO] job_find.ikman.lk: [ikman] Searching: 'Junior ML Engineer'
+2026-04-29 10:32:25 [INFO] job_find.ikman.lk: [ikman] No results for 'Junior ML Engineer' page 1
+2026-04-29 10:32:25 [INFO] job_find.ikman.lk: [ikman] 'Junior ML Engineer' => 0 records
+2026-04-29 10:32:25 [INFO] job_find.ikman.lk: [ikman] Searching: 'Junior Machine Learning Engineer'
+2026-04-29 10:32:29 [INFO] job_find.ikman.lk: [ikman] No results for 'Junior Machine Learning Engineer' page 1
+2026-04-29 10:32:29 [INFO] job_find.ikman.lk: [ikman] 'Junior Machine Learning Engineer' => 0 records
+2026-04-29 10:32:29 [INFO] job_find.main: [ikman.lk] Role 'junior AI Engineer': 0 records collected
+2026-04-29 10:32:29 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:32:37 [INFO] job_find.ikman.lk: [ikman] Searching: 'AI Engineer'
+2026-04-29 10:32:42 [INFO] job_find.ikman.lk: [ikman] No results for 'AI Engineer' page 1
+2026-04-29 10:32:42 [INFO] job_find.ikman.lk: [ikman] 'AI Engineer' => 0 records
+2026-04-29 10:32:42 [INFO] job_find.ikman.lk: [ikman] Searching: 'Machine Learning Engineer'
+2026-04-29 10:32:46 [INFO] job_find.ikman.lk: [ikman] No results for 'Machine Learning Engineer' page 1
+2026-04-29 10:32:46 [INFO] job_find.ikman.lk: [ikman] 'Machine Learning Engineer' => 0 records
+2026-04-29 10:32:46 [INFO] job_find.ikman.lk: [ikman] Searching: 'ML Engineer'
+2026-04-29 10:32:50 [INFO] job_find.ikman.lk: [ikman] No results for 'ML Engineer' page 1
+2026-04-29 10:32:50 [INFO] job_find.ikman.lk: [ikman] 'ML Engineer' => 0 records
+2026-04-29 10:32:50 [INFO] job_find.ikman.lk: [ikman] Searching: 'LLM Engineer'
+2026-04-29 10:32:54 [INFO] job_find.ikman.lk: [ikman] No results for 'LLM Engineer' page 1
+2026-04-29 10:32:54 [INFO] job_find.ikman.lk: [ikman] 'LLM Engineer' => 0 records
+2026-04-29 10:32:54 [INFO] job_find.ikman.lk: [ikman] Searching: 'Generative AI Engineer'
+2026-04-29 10:32:59 [INFO] job_find.ikman.lk: [ikman] No results for 'Generative AI Engineer' page 1
+2026-04-29 10:32:59 [INFO] job_find.ikman.lk: [ikman] 'Generative AI Engineer' => 0 records
+2026-04-29 10:32:59 [INFO] job_find.main: [ikman.lk] Role 'AI Engineer': 0 records collected
+2026-04-29 10:32:59 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:33:07 [INFO] job_find.ikman.lk: [ikman] Searching: 'Automation Engineer'
+2026-04-29 10:33:12 [INFO] job_find.ikman.lk: [ikman] No results for 'Automation Engineer' page 1
+2026-04-29 10:33:12 [INFO] job_find.ikman.lk: [ikman] 'Automation Engineer' => 0 records
+2026-04-29 10:33:12 [INFO] job_find.ikman.lk: [ikman] Searching: 'AI Engineer'
+2026-04-29 10:33:16 [INFO] job_find.ikman.lk: [ikman] No results for 'AI Engineer' page 1
+2026-04-29 10:33:16 [INFO] job_find.ikman.lk: [ikman] 'AI Engineer' => 0 records
+2026-04-29 10:33:16 [INFO] job_find.ikman.lk: [ikman] Searching: 'Machine Learning Engineer'
+2026-04-29 10:33:20 [INFO] job_find.ikman.lk: [ikman] No results for 'Machine Learning Engineer' page 1
+2026-04-29 10:33:20 [INFO] job_find.ikman.lk: [ikman] 'Machine Learning Engineer' => 0 records
+2026-04-29 10:33:20 [INFO] job_find.ikman.lk: [ikman] Searching: 'ML Engineer'
+2026-04-29 10:33:24 [INFO] job_find.ikman.lk: [ikman] No results for 'ML Engineer' page 1
+2026-04-29 10:33:24 [INFO] job_find.ikman.lk: [ikman] 'ML Engineer' => 0 records
+2026-04-29 10:33:24 [INFO] job_find.ikman.lk: [ikman] Searching: 'LLM Engineer'
+2026-04-29 10:33:29 [INFO] job_find.ikman.lk: [ikman] No results for 'LLM Engineer' page 1
+2026-04-29 10:33:29 [INFO] job_find.ikman.lk: [ikman] 'LLM Engineer' => 0 records
+2026-04-29 10:33:29 [INFO] job_find.main: [ikman.lk] Role 'Automation Engineer': 0 records collected
+2026-04-29 10:33:29 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:33:45 [INFO] job_find.ikman.lk: [ikman] Searching: 'Data Scientist'
+2026-04-29 10:33:50 [INFO] job_find.ikman.lk: [ikman] No results for 'Data Scientist' page 1
+2026-04-29 10:33:50 [INFO] job_find.ikman.lk: [ikman] 'Data Scientist' => 0 records
+2026-04-29 10:33:50 [INFO] job_find.ikman.lk: [ikman] Searching: 'Machine Learning Scientist'
+2026-04-29 10:33:54 [INFO] job_find.ikman.lk: [ikman] No results for 'Machine Learning Scientist' page 1
+2026-04-29 10:33:54 [INFO] job_find.ikman.lk: [ikman] 'Machine Learning Scientist' => 0 records
+2026-04-29 10:33:54 [INFO] job_find.ikman.lk: [ikman] Searching: 'Data Analyst'
+2026-04-29 10:33:59 [INFO] job_find.ikman.lk: [ikman] No results for 'Data Analyst' page 1
+2026-04-29 10:33:59 [INFO] job_find.ikman.lk: [ikman] 'Data Analyst' => 0 records
+2026-04-29 10:33:59 [INFO] job_find.ikman.lk: [ikman] Searching: 'Research Scientist'
+2026-04-29 10:34:03 [INFO] job_find.ikman.lk: [ikman] No results for 'Research Scientist' page 1
+2026-04-29 10:34:03 [INFO] job_find.ikman.lk: [ikman] 'Research Scientist' => 0 records
+2026-04-29 10:34:03 [INFO] job_find.ikman.lk: [ikman] Searching: 'ML Engineer'
+2026-04-29 10:34:07 [INFO] job_find.ikman.lk: [ikman] No results for 'ML Engineer' page 1
+2026-04-29 10:34:07 [INFO] job_find.ikman.lk: [ikman] 'ML Engineer' => 0 records
+2026-04-29 10:34:07 [INFO] job_find.main: [ikman.lk] Role 'Data Scientist': 0 records collected
+2026-04-29 10:34:07 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-29 10:34:20 [INFO] job_find.ikman.lk: [ikman] Searching: 'Software Engineer'
+2026-04-29 10:34:24 [INFO] job_find.ikman.lk: [ikman] No results for 'Software Engineer' page 1
+2026-04-29 10:34:24 [INFO] job_find.ikman.lk: [ikman] 'Software Engineer' => 0 records
+2026-04-29 10:34:24 [INFO] job_find.ikman.lk: [ikman] Searching: 'Software Developer'
+2026-04-29 10:34:29 [INFO] job_find.ikman.lk: [ikman] 'Software Developer' => 2 records
+2026-04-29 10:34:31 [INFO] job_find.ikman.lk: [ikman] Searching: 'Application Developer'
+2026-04-29 10:34:35 [INFO] job_find.ikman.lk: [ikman] No results for 'Application Developer' page 1
+2026-04-29 10:34:35 [INFO] job_find.ikman.lk: [ikman] 'Application Developer' => 0 records
+2026-04-29 10:34:35 [INFO] job_find.ikman.lk: [ikman] Searching: 'Backend Engineer'
+2026-04-29 10:34:39 [INFO] job_find.ikman.lk: [ikman] No results for 'Backend Engineer' page 1
+2026-04-29 10:34:39 [INFO] job_find.ikman.lk: [ikman] 'Backend Engineer' => 0 records
+2026-04-29 10:34:39 [INFO] job_find.ikman.lk: [ikman] Searching: 'Full Stack Developer'
+2026-04-29 10:34:43 [INFO] job_find.ikman.lk: [ikman] No results for 'Full Stack Developer' page 1
+2026-04-29 10:34:43 [INFO] job_find.ikman.lk: [ikman] 'Full Stack Developer' => 0 records
+2026-04-29 10:34:44 [INFO] job_find.main: [ikman.lk] Role 'Software Engineer': 2 records collected
+2026-04-29 10:34:44 [INFO] job_find.main: --- Scraping: jobseeker.lk ---
+2026-04-29 10:35:26 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'junior AI Engineer': 0 records
+2026-04-29 10:35:26 [INFO] job_find.main: [jobseeker.lk] Role 'junior AI Engineer': 0 records collected
+2026-04-29 10:36:08 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'AI Engineer': 39 records
+2026-04-29 10:36:08 [INFO] job_find.main: [jobseeker.lk] Role 'AI Engineer': 39 records collected
+2026-04-29 10:36:50 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'Automation Engineer': 71 records
+2026-04-29 10:36:50 [INFO] job_find.main: [jobseeker.lk] Role 'Automation Engineer': 71 records collected
+2026-04-29 10:37:33 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'Data Scientist': 36 records
+2026-04-29 10:37:33 [INFO] job_find.main: [jobseeker.lk] Role 'Data Scientist': 36 records collected
+2026-04-29 10:38:19 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'Software Engineer': 65 records
+2026-04-29 10:38:19 [INFO] job_find.main: [jobseeker.lk] Role 'Software Engineer': 65 records collected
+2026-04-29 10:38:19 [INFO] job_find.main: --- Scraping: whatsapp_exports ---
+2026-04-29 10:38:19 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'junior AI Engineer': 0 records from data\whatsapp
+2026-04-29 10:38:19 [INFO] job_find.main: [whatsapp_exports] Role 'junior AI Engineer': 0 records collected
+2026-04-29 10:38:19 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'AI Engineer': 0 records from data\whatsapp
+2026-04-29 10:38:19 [INFO] job_find.main: [whatsapp_exports] Role 'AI Engineer': 0 records collected
+2026-04-29 10:38:19 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'Automation Engineer': 0 records from data\whatsapp
+2026-04-29 10:38:19 [INFO] job_find.main: [whatsapp_exports] Role 'Automation Engineer': 0 records collected
+2026-04-29 10:38:19 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'Data Scientist': 0 records from data\whatsapp
+2026-04-29 10:38:19 [INFO] job_find.main: [whatsapp_exports] Role 'Data Scientist': 0 records collected
+2026-04-29 10:38:19 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'Software Engineer': 0 records from data\whatsapp
+2026-04-29 10:38:19 [INFO] job_find.main: [whatsapp_exports] Role 'Software Engineer': 0 records collected
+2026-04-29 10:38:19 [INFO] job_find.main: Total raw records: 378
+2026-04-29 10:38:19 [INFO] job_find.main: Freshness filter: kept 151 records from last 7 days, ignored 227 older/undated records
+2026-04-29 10:38:19 [INFO] job_find.dedupe: Deduplication: 151 => 31 records (removed 120)
+2026-04-29 10:38:19 [INFO] job_find.main: After deduplication: 31 records
+2026-04-29 10:38:19 [INFO] job_find.scoring: Scoring complete. Top score: 70.5
+2026-04-29 10:38:19 [INFO] job_find.main: Top 5 jobs:
+2026-04-29 10:38:19 [INFO] job_find.main:   1. [70.5] Software Engineer -Backend (1) @ Jobfactory (topjobs.lk)
+2026-04-29 10:38:19 [INFO] job_find.main:   2. [69.1] Software Engineer Intern @  (jobseeker.lk)
+2026-04-29 10:38:19 [INFO] job_find.main:   3. [68.0] Software Engineering Intern @  (jobseeker.lk)
+2026-04-29 10:38:19 [INFO] job_find.main:   4. [60.8] Software Engineer -Mobile (1) @ Jobfactory (topjobs.lk)
+2026-04-29 10:38:19 [INFO] job_find.main:   5. [60.1] Software Engineer - Frontend (1) @ Jobfactory (topjobs.lk)
+2026-04-29 10:38:19 [INFO] job_find.history_store: Loaded 42 previous records from jobs_2026-04-28.json
+2026-04-29 10:38:20 [WARNING] job_find.excel_exporter: Excel file is locked or unavailable: output\jobs_2026-04-29.xlsx
+2026-04-29 10:38:20 [WARNING] job_find.excel_exporter: Default Excel file was unavailable, exported to fallback path: output\jobs_2026-04-29_103820.xlsx
+2026-04-29 10:38:20 [INFO] job_find.excel_exporter: Excel exported: output\jobs_2026-04-29_103820.xlsx
+2026-04-29 10:38:20 [INFO] job_find.main: Excel output: output\jobs_2026-04-29_103820.xlsx
+2026-04-29 10:38:20 [INFO] job_find.snapshots: Processed data saved: data\processed\20260429_103820_deduped_scored.json (31 records)
+2026-04-29 10:38:20 [INFO] job_find.history_store: History saved: data\history\jobs_2026-04-29.json (31 records)

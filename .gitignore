@@ -1,0 +1,6 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+output/email_previews/
+data/applications_sent.csv

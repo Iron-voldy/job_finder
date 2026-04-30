@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import sys
 import os
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +19,8 @@ from src.models import JobRecord
 from src.scoring import score_records
 from src.sources.topjobs import TopJobsSource
 from src.sources.ikman import IkmanSource
+from src.sources.jobseeker import JobseekerSource
+from src.sources.whatsapp_exports import WhatsAppExportSource
 from src.sources.xpressjobs import XpressJobsSource
 from src.storage.history_store import load_previous, save_history
 from src.storage.snapshots import save_processed
@@ -52,6 +54,10 @@ def run(roles: list[str]) -> None:
         active_sources.append(TopJobsSource(sources_cfg["topjobs"]))
     if sources_cfg.get("ikman", {}).get("enabled", True):
         active_sources.append(IkmanSource(sources_cfg["ikman"]))
+    if sources_cfg.get("jobseeker", {}).get("enabled", True):
+        active_sources.append(JobseekerSource(sources_cfg["jobseeker"]))
+    if sources_cfg.get("whatsapp_exports", {}).get("enabled", True):
+        active_sources.append(WhatsAppExportSource(sources_cfg["whatsapp_exports"]))
     if sources_cfg.get("xpressjobs", {}).get("enabled", False):
         active_sources.append(XpressJobsSource(sources_cfg["xpressjobs"]))
 
@@ -87,12 +93,23 @@ def run(roles: list[str]) -> None:
 
     logger.info("Total raw records: %d", len(all_records))
 
+    # --- Freshness filter ---
+    scoring_cfg = cfg.scoring
+    recent_days = int(scoring_cfg.get("fresh_posting_days", 7))
+    before_recent_filter = len(all_records)
+    all_records = _filter_recent_records(all_records, run_date, recent_days)
+    ignored_old_or_unknown = before_recent_filter - len(all_records)
+    logger.info(
+        "Freshness filter: kept %d records from last %d days, ignored %d older/undated records",
+        len(all_records), recent_days, ignored_old_or_unknown,
+    )
+
     if not all_records:
-        logger.warning("No records collected. Check network connection and site availability.")
-        print("\nNo jobs were found. This may be due to:")
+        logger.warning("No recent records collected after filtering to last %d days.", recent_days)
+        print(f"\nNo jobs were found from the last {recent_days} days. This may be due to:")
         print("  - Network connectivity issues")
         print("  - The job sites may have changed their HTML structure")
-        print("  - No matching jobs available right now")
+        print("  - No fresh matching jobs available right now")
         print(f"\nCheck logs/run_{run_date}.log for details.")
 
     # --- Deduplication ---
@@ -101,7 +118,6 @@ def run(roles: list[str]) -> None:
     logger.info("After deduplication: %d records", len(deduped))
 
     # --- Scoring ---
-    scoring_cfg = cfg.scoring
     scored = score_records(deduped, expansion, weights=scoring_cfg)
     logger.info("Top 5 jobs:")
     for i, rec in enumerate(scored[:5], 1):
@@ -133,6 +149,7 @@ def run(roles: list[str]) -> None:
     print("=" * 60)
     print(f"  Date:            {run_date}")
     print(f"  Raw records:     {len(all_records)}")
+    print(f"  Ignored old:     {ignored_old_or_unknown}")
     print(f"  After dedupe:    {len(deduped)}")
     print(f"  New (vs prev):   {sum(1 for r in scored if not any(r.source_url == p.source_url for p in previous_records))}")
     print(f"  Excel:           {excel_path}")
@@ -152,6 +169,19 @@ def main() -> None:
         roles = prompt_roles()
 
     run(roles)
+
+
+def _filter_recent_records(
+    records: list[JobRecord],
+    run_date: date,
+    recent_days: int,
+) -> list[JobRecord]:
+    cutoff = run_date - timedelta(days=recent_days)
+    return [
+        record
+        for record in records
+        if record.posted_date is not None and cutoff <= record.posted_date <= run_date
+    ]
 
 
 if __name__ == "__main__":

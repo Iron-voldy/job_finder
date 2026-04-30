@@ -169,7 +169,7 @@ class TopJobsSource(JobSource):
         jc_span = content_cell.find("span", id=re.compile(r"hdnJC\d+"))
         job_code = clean(jc_span.get_text()) if jc_span else ""
 
-        full_text = f"{title} {company} {desc}"
+        full_text = f"{title} {company} {desc} {location}"
 
         return JobRecord(
             source=self.source_name,
