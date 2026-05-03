@@ -38,10 +38,11 @@ output/jobs_2026-04-24.xlsx
 
 ## Send Job Application Email
 
-Use `apply.py` when you have a company email address. It sends the AI Engineer application email with this subject:
+Use `apply.py` when you have a company email address. It supports two application types:
 
 ```text
-Application for AI Engineer Role – Hasindu Wanninayake
+Application for AI Engineer Role - Hasindu Wanninayake
+Application for Software Engineer Role - Hasindu Wanninayake
 ```
 
 First set your SMTP login. For Gmail, use an app password, not your normal Gmail password:
@@ -54,16 +55,18 @@ $env:SMTP_PASSWORD="your-gmail-app-password"
 Preview without sending:
 
 ```bash
-python apply.py careers@example.com --dry-run
+python apply.py careers@example.com --role ai --dry-run
+python apply.py careers@example.com --role software --dry-run
 ```
 
 Send for real:
 
 ```bash
-python apply.py careers@example.com
+python apply.py careers@example.com --role ai
+python apply.py careers@example.com --role software
 ```
 
-The script attaches `CV_Hasindu_Wanninayake.pdf` automatically and records sent applications in `data/applications_sent.csv`.
+If you do not pass `--role`, the script asks you to choose `AI Engineer` or `Software Engineer`. It attaches `CV_Hasindu_Wanninayake.pdf` automatically and records sent applications in `data/applications_sent.csv`.
 
 ## Excel Sheets
 

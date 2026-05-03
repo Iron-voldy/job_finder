@@ -201,3 +201,116 @@
 2026-04-30 13:49:14 [INFO] job_find.main: Excel output: output\jobs_2026-04-30.xlsx
 2026-04-30 13:49:14 [INFO] job_find.snapshots: Processed data saved: data\processed\20260430_134914_deduped_scored.json (41 records)
 2026-04-30 13:49:14 [INFO] job_find.history_store: History saved: data\history\jobs_2026-04-30.json (41 records)
+2026-04-30 16:43:44 [INFO] job_find.main: === Job Find Run: 2026-04-30 ===
+2026-04-30 16:43:44 [INFO] job_find.main: Roles requested: ['software engineer', 'junior software engineer', 'AI Engineer']
+2026-04-30 16:43:44 [INFO] job_find.main: Total unique search keywords: 55
+2026-04-30 16:43:44 [INFO] job_find.main: Active sources: ['topjobs.lk', 'ikman.lk', 'jobseeker.lk', 'whatsapp_exports']
+2026-04-30 16:43:44 [INFO] job_find.main: --- Scraping: topjobs.lk ---
+2026-04-30 16:43:44 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (8 keywords)
+2026-04-30 16:43:46 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-30 16:43:48 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 229 raw rows, contributed to totals
+2026-04-30 16:43:50 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-30 16:44:14 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4505 raw rows, contributed to totals
+2026-04-30 16:44:16 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-30 16:44:17 [INFO] job_find.topjobs.lk: [topjobs] HNS: 103 raw rows, contributed to totals
+2026-04-30 16:44:19 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 110
+2026-04-30 16:44:19 [INFO] job_find.main: [topjobs.lk] Role 'software engineer': 110 records collected
+2026-04-30 16:44:19 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (54 keywords)
+2026-04-30 16:44:19 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-30 16:44:20 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 229 raw rows, contributed to totals
+2026-04-30 16:44:22 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-30 16:44:46 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4505 raw rows, contributed to totals
+2026-04-30 16:44:48 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-30 16:44:48 [INFO] job_find.topjobs.lk: [topjobs] HNS: 103 raw rows, contributed to totals
+2026-04-30 16:44:50 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 108
+2026-04-30 16:44:50 [INFO] job_find.main: [topjobs.lk] Role 'junior software engineer': 108 records collected
+2026-04-30 16:44:50 [INFO] job_find.topjobs.lk: [topjobs] Starting optimized category search (13 keywords)
+2026-04-30 16:44:51 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-Sware/DB/QA/Web/Graphics/GIS
+2026-04-30 16:44:51 [INFO] job_find.topjobs.lk: [topjobs] SDQ: 229 raw rows, contributed to totals
+2026-04-30 16:44:53 [INFO] job_find.topjobs.lk: [topjobs] Category: R&D/Science/Research
+2026-04-30 16:45:23 [INFO] job_find.topjobs.lk: [topjobs] RDS: 4505 raw rows, contributed to totals
+2026-04-30 16:45:25 [INFO] job_find.topjobs.lk: [topjobs] Category: IT-HWare/Networks/Systems
+2026-04-30 16:45:25 [INFO] job_find.topjobs.lk: [topjobs] HNS: 103 raw rows, contributed to totals
+2026-04-30 16:45:27 [INFO] job_find.topjobs.lk: [topjobs] Total matched records: 14
+2026-04-30 16:45:27 [INFO] job_find.main: [topjobs.lk] Role 'AI Engineer': 14 records collected
+2026-04-30 16:45:27 [INFO] job_find.main: --- Scraping: ikman.lk ---
+2026-04-30 16:45:27 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-30 16:45:29 [INFO] job_find.ikman.lk: [ikman] Searching: 'software engineer'
+2026-04-30 16:45:40 [INFO] job_find.ikman.lk: [ikman] No results for 'software engineer' page 1
+2026-04-30 16:45:40 [INFO] job_find.ikman.lk: [ikman] 'software engineer' => 0 records
+2026-04-30 16:45:40 [INFO] job_find.ikman.lk: [ikman] Searching: 'Software Engineer'
+2026-04-30 16:45:44 [INFO] job_find.ikman.lk: [ikman] No results for 'Software Engineer' page 1
+2026-04-30 16:45:44 [INFO] job_find.ikman.lk: [ikman] 'Software Engineer' => 0 records
+2026-04-30 16:45:44 [INFO] job_find.ikman.lk: [ikman] Searching: 'Software Developer'
+2026-04-30 16:45:49 [INFO] job_find.ikman.lk: [ikman] 'Software Developer' => 2 records
+2026-04-30 16:45:51 [INFO] job_find.ikman.lk: [ikman] Searching: 'Application Developer'
+2026-04-30 16:45:56 [INFO] job_find.ikman.lk: [ikman] No results for 'Application Developer' page 1
+2026-04-30 16:45:56 [INFO] job_find.ikman.lk: [ikman] 'Application Developer' => 0 records
+2026-04-30 16:45:56 [INFO] job_find.ikman.lk: [ikman] Searching: 'Backend Engineer'
+2026-04-30 16:46:00 [INFO] job_find.ikman.lk: [ikman] No results for 'Backend Engineer' page 1
+2026-04-30 16:46:00 [INFO] job_find.ikman.lk: [ikman] 'Backend Engineer' => 0 records
+2026-04-30 16:46:01 [INFO] job_find.main: [ikman.lk] Role 'software engineer': 2 records collected
+2026-04-30 16:46:01 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-30 16:46:02 [INFO] job_find.ikman.lk: [ikman] Searching: 'junior software engineer'
+2026-04-30 16:46:07 [INFO] job_find.ikman.lk: [ikman] No results for 'junior software engineer' page 1
+2026-04-30 16:46:07 [INFO] job_find.ikman.lk: [ikman] 'junior software engineer' => 0 records
+2026-04-30 16:46:07 [INFO] job_find.ikman.lk: [ikman] Searching: 'AI Engineer'
+2026-04-30 16:46:11 [INFO] job_find.ikman.lk: [ikman] No results for 'AI Engineer' page 1
+2026-04-30 16:46:11 [INFO] job_find.ikman.lk: [ikman] 'AI Engineer' => 0 records
+2026-04-30 16:46:11 [INFO] job_find.ikman.lk: [ikman] Searching: 'Machine Learning Engineer'
+2026-04-30 16:46:16 [INFO] job_find.ikman.lk: [ikman] No results for 'Machine Learning Engineer' page 1
+2026-04-30 16:46:16 [INFO] job_find.ikman.lk: [ikman] 'Machine Learning Engineer' => 0 records
+2026-04-30 16:46:16 [INFO] job_find.ikman.lk: [ikman] Searching: 'ML Engineer'
+2026-04-30 16:46:20 [INFO] job_find.ikman.lk: [ikman] No results for 'ML Engineer' page 1
+2026-04-30 16:46:20 [INFO] job_find.ikman.lk: [ikman] 'ML Engineer' => 0 records
+2026-04-30 16:46:20 [INFO] job_find.ikman.lk: [ikman] Searching: 'LLM Engineer'
+2026-04-30 16:46:24 [INFO] job_find.ikman.lk: [ikman] No results for 'LLM Engineer' page 1
+2026-04-30 16:46:24 [INFO] job_find.ikman.lk: [ikman] 'LLM Engineer' => 0 records
+2026-04-30 16:46:25 [INFO] job_find.main: [ikman.lk] Role 'junior software engineer': 0 records collected
+2026-04-30 16:46:25 [INFO] job_find.ikman.lk: [ikman] Single-session search: 5 keywords
+2026-04-30 16:46:26 [INFO] job_find.ikman.lk: [ikman] Searching: 'AI Engineer'
+2026-04-30 16:46:40 [INFO] job_find.ikman.lk: [ikman] No results for 'AI Engineer' page 1
+2026-04-30 16:46:40 [INFO] job_find.ikman.lk: [ikman] 'AI Engineer' => 0 records
+2026-04-30 16:46:40 [INFO] job_find.ikman.lk: [ikman] Searching: 'Machine Learning Engineer'
+2026-04-30 16:46:45 [INFO] job_find.ikman.lk: [ikman] No results for 'Machine Learning Engineer' page 1
+2026-04-30 16:46:45 [INFO] job_find.ikman.lk: [ikman] 'Machine Learning Engineer' => 0 records
+2026-04-30 16:46:45 [INFO] job_find.ikman.lk: [ikman] Searching: 'ML Engineer'
+2026-04-30 16:46:50 [INFO] job_find.ikman.lk: [ikman] No results for 'ML Engineer' page 1
+2026-04-30 16:46:50 [INFO] job_find.ikman.lk: [ikman] 'ML Engineer' => 0 records
+2026-04-30 16:46:50 [INFO] job_find.ikman.lk: [ikman] Searching: 'LLM Engineer'
+2026-04-30 16:46:55 [INFO] job_find.ikman.lk: [ikman] No results for 'LLM Engineer' page 1
+2026-04-30 16:46:55 [INFO] job_find.ikman.lk: [ikman] 'LLM Engineer' => 0 records
+2026-04-30 16:46:55 [INFO] job_find.ikman.lk: [ikman] Searching: 'Generative AI Engineer'
+2026-04-30 16:47:00 [INFO] job_find.ikman.lk: [ikman] No results for 'Generative AI Engineer' page 1
+2026-04-30 16:47:00 [INFO] job_find.ikman.lk: [ikman] 'Generative AI Engineer' => 0 records
+2026-04-30 16:47:00 [INFO] job_find.main: [ikman.lk] Role 'AI Engineer': 0 records collected
+2026-04-30 16:47:00 [INFO] job_find.main: --- Scraping: jobseeker.lk ---
+2026-04-30 16:47:50 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'software engineer': 51 records
+2026-04-30 16:47:50 [INFO] job_find.main: [jobseeker.lk] Role 'software engineer': 51 records collected
+2026-04-30 16:48:36 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'junior software engineer': 65 records
+2026-04-30 16:48:36 [INFO] job_find.main: [jobseeker.lk] Role 'junior software engineer': 65 records collected
+2026-04-30 16:49:23 [INFO] job_find.jobseeker.lk: [jobseeker.lk] Role 'AI Engineer': 39 records
+2026-04-30 16:49:23 [INFO] job_find.main: [jobseeker.lk] Role 'AI Engineer': 39 records collected
+2026-04-30 16:49:23 [INFO] job_find.main: --- Scraping: whatsapp_exports ---
+2026-04-30 16:49:23 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'software engineer': 0 records from data\whatsapp
+2026-04-30 16:49:23 [INFO] job_find.main: [whatsapp_exports] Role 'software engineer': 0 records collected
+2026-04-30 16:49:23 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'junior software engineer': 0 records from data\whatsapp
+2026-04-30 16:49:23 [INFO] job_find.main: [whatsapp_exports] Role 'junior software engineer': 0 records collected
+2026-04-30 16:49:23 [INFO] job_find.whatsapp_exports: [whatsapp_exports] Role 'AI Engineer': 0 records from data\whatsapp
+2026-04-30 16:49:23 [INFO] job_find.main: [whatsapp_exports] Role 'AI Engineer': 0 records collected
+2026-04-30 16:49:23 [INFO] job_find.main: Total raw records: 389
+2026-04-30 16:49:23 [INFO] job_find.main: Freshness filter: kept 217 records from last 7 days, ignored 172 older/undated records
+2026-04-30 16:49:23 [INFO] job_find.dedupe: Deduplication: 217 => 39 records (removed 178)
+2026-04-30 16:49:23 [INFO] job_find.main: After deduplication: 39 records
+2026-04-30 16:49:23 [INFO] job_find.scoring: Scoring complete. Top score: 70.5
+2026-04-30 16:49:23 [INFO] job_find.main: Top 5 jobs:
+2026-04-30 16:49:23 [INFO] job_find.main:   1. [70.5] Software Engineer -Backend (1) @ Jobfactory (topjobs.lk)
+2026-04-30 16:49:23 [INFO] job_find.main:   2. [69.1] Intern – Backend Developer @  (jobseeker.lk)
+2026-04-30 16:49:23 [INFO] job_find.main:   3. [68.0] Software Engineering Intern @  (jobseeker.lk)
+2026-04-30 16:49:23 [INFO] job_find.main:   4. [60.8] Software Engineer -Mobile (1) @ Jobfactory (topjobs.lk)
+2026-04-30 16:49:23 [INFO] job_find.main:   5. [60.1] Software Engineer - Frontend (1) @ Jobfactory (topjobs.lk)
+2026-04-30 16:49:23 [INFO] job_find.history_store: Loaded 31 previous records from jobs_2026-04-29.json
+2026-04-30 16:49:23 [INFO] job_find.excel_exporter: Excel exported: output\jobs_2026-04-30.xlsx
+2026-04-30 16:49:23 [INFO] job_find.main: Excel output: output\jobs_2026-04-30.xlsx
+2026-04-30 16:49:23 [INFO] job_find.snapshots: Processed data saved: data\processed\20260430_164923_deduped_scored.json (39 records)
+2026-04-30 16:49:23 [INFO] job_find.history_store: History saved: data\history\jobs_2026-04-30.json (39 records)

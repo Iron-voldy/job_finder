@@ -14,10 +14,13 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 CV_PATH = ROOT / "CV_Hasindu_Wanninayake.pdf"
 DEFAULT_SENDER = "hasindutwm@gmail.com"
-DEFAULT_SUBJECT = "Application for AI Engineer Role – Hasindu Wanninayake"
 APPLICATION_LOG = ROOT / "data" / "applications_sent.csv"
 
-MAIL_BODY = """Dear Hiring Team,
+APPLICATION_PROFILES = {
+    "ai": {
+        "label": "AI Engineer",
+        "subject": "Application for AI Engineer Role - Hasindu Wanninayake",
+        "body": """Dear Hiring Team,
 
 I am writing to apply for the AI Engineer position at your organization. As a Full Stack Software Engineer with hands-on production experience building and deploying AI-powered systems, I am confident I can bring immediate and meaningful value to your team.
 
@@ -40,13 +43,44 @@ Email: hasindutwm@gmail.com
 LinkedIn: linkedin.com/in/hasindu-wanninayake-1ab155276
 Portfolio: https://hasindu-beta.vercel.app/
 GitHub: github.com/Iron-voldy
-"""
+""",
+    },
+    "software": {
+        "label": "Software Engineer",
+        "subject": "Application for Software Engineer Role - Hasindu Wanninayake",
+        "body": """Dear Hiring Team,
+
+I am writing to apply for the Software Engineer position at your organization. As a Full Stack Software Engineer with hands-on production experience building scalable web, mobile, API, automation, and AI-powered systems, I am confident I can bring immediate and meaningful value to your team.
+
+In my current role at Aahaas, a lifestyle travel super-app, I have engineered production-grade software across the stack, including backend APIs, frontend interfaces, MySQL-backed systems, automation workflows, and deployed client-facing platforms. I also single-handedly architected and delivered an AI-powered travel itinerary system using LLM models, n8n automation workflows, and MySQL, now live at dev.aahaas.com.
+
+Beyond AI, I bring strong full stack capabilities across Java, the MERN stack (MongoDB, Express, React, Node.js), REST APIs, Spring Boot, and mobile development. I enjoy owning features end to end, turning business requirements into reliable software, and improving systems until they are practical for real users.
+
+I am genuinely excited about the opportunity to contribute to your team's work, and I would welcome the chance to walk you through my projects in an interview at your earliest convenience.
+
+Please find my CV attached for your review.
+
+Thank you for your time and consideration.
+
+Yours sincerely,
+Hasindu Wanninayake
+Full Stack Software Engineer
+
+Phone: +94 077 939 3662
+Email: hasindutwm@gmail.com
+LinkedIn: linkedin.com/in/hasindu-wanninayake-1ab155276
+Portfolio: https://hasindu-beta.vercel.app/
+GitHub: github.com/Iron-voldy
+""",
+    },
+}
 
 
 def main() -> None:
     load_local_env(ROOT / ".env.local")
     load_local_env(ROOT / ".env")
     args = parse_args()
+
     recipient = args.to or input("Company email to apply to: ").strip()
     if not recipient:
         raise SystemExit("Recipient email is required.")
@@ -55,12 +89,15 @@ def main() -> None:
     if not CV_PATH.exists():
         raise SystemExit(f"CV attachment not found: {CV_PATH}")
 
+    profile_key = args.role or prompt_application_role()
+    profile = APPLICATION_PROFILES[profile_key]
+    subject = args.subject or profile["subject"]
     sender = args.sender or os.getenv("SMTP_FROM") or os.getenv("SMTP_USER") or DEFAULT_SENDER
     msg = build_message(
         sender=sender,
         recipient=recipient,
-        subject=args.subject,
-        body=MAIL_BODY,
+        subject=subject,
+        body=profile["body"],
         attachment=CV_PATH,
     )
 
@@ -73,7 +110,8 @@ def main() -> None:
         print()
         print(f"To:      {recipient}")
         print(f"From:    {sender}")
-        print(f"Subject: {args.subject}")
+        print(f"Role:    {profile['label']}")
+        print(f"Subject: {subject}")
         print(f"CV:      {CV_PATH}")
         confirm = input("Send this application email now? Type YES to send: ").strip()
         if confirm != "YES":
@@ -81,19 +119,25 @@ def main() -> None:
             return
 
     send_message(msg, args)
-    log_application(recipient, args.subject, sender)
+    log_application(recipient, subject, sender, profile["label"])
     print(f"Application email sent to {recipient}")
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Send Hasindu's AI Engineer application email with CV attached."
+        description="Send Hasindu's job application email with CV attached."
     )
     parser.add_argument("to", nargs="?", help="Company/recruiter email address")
     parser.add_argument(
+        "--role",
+        choices=sorted(APPLICATION_PROFILES),
+        default="",
+        help="Application profile to use: ai or software.",
+    )
+    parser.add_argument(
         "--subject",
-        default=DEFAULT_SUBJECT,
-        help="Email subject line",
+        default="",
+        help="Optional custom email subject line.",
     )
     parser.add_argument(
         "--sender",
@@ -107,6 +151,17 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--dry-run", action="store_true", help="Save an .eml preview instead of sending")
     parser.add_argument("--yes", action="store_true", help="Skip final confirmation prompt")
     return parser.parse_args()
+
+
+def prompt_application_role() -> str:
+    print()
+    print("Choose application type:")
+    print("  1. AI Engineer")
+    print("  2. Software Engineer")
+    choice = input("Enter 1 or 2: ").strip()
+    if choice == "2":
+        return "software"
+    return "ai"
 
 
 def load_local_env(path: Path) -> None:
@@ -166,19 +221,19 @@ def save_preview(msg: EmailMessage, recipient: str) -> Path:
     out_dir = ROOT / "output" / "email_previews"
     out_dir.mkdir(parents=True, exist_ok=True)
     safe_recipient = recipient.replace("@", "_at_").replace(".", "_")
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
     path = out_dir / f"application_{safe_recipient}_{timestamp}.eml"
     path.write_bytes(bytes(msg))
     return path
 
 
-def log_application(recipient: str, subject: str, sender: str) -> None:
+def log_application(recipient: str, subject: str, sender: str, role: str) -> None:
     APPLICATION_LOG.parent.mkdir(parents=True, exist_ok=True)
     exists = APPLICATION_LOG.exists()
     with APPLICATION_LOG.open("a", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(
             f,
-            fieldnames=["sent_at", "recipient", "subject", "sender", "cv"],
+            fieldnames=["sent_at", "recipient", "role", "subject", "sender", "cv"],
         )
         if not exists:
             writer.writeheader()
@@ -186,6 +241,7 @@ def log_application(recipient: str, subject: str, sender: str) -> None:
             {
                 "sent_at": datetime.now().isoformat(timespec="seconds"),
                 "recipient": recipient,
+                "role": role,
                 "subject": subject,
                 "sender": sender,
                 "cv": str(CV_PATH),
